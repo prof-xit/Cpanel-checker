@@ -1,5 +1,5 @@
 # Cpanel-checker
-Priv Cpanel Gui Checker by devjf [ TELEGRAM ]
+Priv Cpanel Gui Checker
 
 
 • Multi-threaded (1-50 threads)
@@ -15,5 +15,3 @@ Priv Cpanel Gui Checker by devjf [ TELEGRAM ]
 ✗ CP_Trash.txt → Failed
 
 Auto-send working creds with Markdown format
-
-CHANNEL LINK -: https://t.me/revsk ( JOIN FOR MORE TOOLS. )
